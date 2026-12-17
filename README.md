@@ -1,6 +1,6 @@
 # PABW — Zahra Maziluna Putri Aditia — 25523246
 
-Repo ini memuat pekerjaan mata kuliah Pengembangan Aplikasi Berbasis Web, satu folder untuk setiap pertemuan.
+Repo ini memuat pekerjaan mata kuliah Pengembangan Aplikasi Berbasis Web (SIF302), Kelas B, Semester Gasal 2026/2027, Informatika UII, satu folder untuk setiap pertemuan.
 
 ## Pertemuan 3 — Halaman Profil Saya
           
@@ -271,3 +271,65 @@ Jalankan proyek dari folder `worksheet-p12/` dengan `npm install`, lalu `npm run
 **Catatan penggunaan AI:** AI membantu proses pemindahan ke komponen Vue, penyambungan state dan penyimpanan preferensi, serta dokumentasi. Topik, data makanan, stylesheet, dan fungsi API berasal dari pekerjaan penulis pada pertemuan sebelumnya.
 
 **Pemeriksaan:** Build Vite berhasil dan halaman preview menampilkan data serta gambar. Periksa kembali dengan Node.js LTS yang disyaratkan worksheet sebelum penyerahan.
+
+## Pertemuan 13
+
+Mengikuti isi dan berkas yang sudah tersedia pada repositori sebelum Pertemuan 14 (tidak ada berkas tambahan yang diubah).
+
+## Pertemuan 14 — Kick-off Proyek Kelompok Fokus IMO
+
+Memulai proyek Kelompok 6 (**Fokus IMO**) untuk pengembangan sistem informasi destinasi wisata di Kota Yogyakarta.
+
+* **Repositori kelompok:** [Informasi-destinasi-wisata-di-Kota-Yogyakarta-](https://github.com/syhrxul/Informasi-destinasi-wisata-di-Kota-Yogyakarta-)
+
+## Pertemuan 18 — Setup Lingkungan Server Lokal (XAMPP)
+
+Menyiapkan lingkungan pengembangan lokal PHP dan MySQL menggunakan XAMPP serta memverifikasi konfigurasi PHP.
+
+* **Berkas yang digunakan:** `p18/info.php`
+
+## Pertemuan 19 — Pengantar Basis Data & ERD
+
+Perancangan konsep basis data dan Entity-Relationship Diagram (ERD) proyek kelompok (diserahkan dalam bentuk PDF/ERD kelompok).
+
+## Pertemuan 20 — Normalisasi 3NF & SQL DDL PustakaUII
+
+Merancang skema basis data ternormalisasi 3NF dan mendefinisikan struktur tabel SQL DDL untuk `PustakaUII`.
+
+* **Berkas yang digunakan:** `p20/01_skema.sql`
+
+## Pertemuan 21 — SQL Query (`hr` & `pustakauii`)
+
+Latihan query SQL pada basis data `hr` dan `pustakauii`.
+
+* **Berkas yang digunakan:** `p21/p21_jawaban.sql`
+
+## Pertemuan 23 — PHP Modern: Dasar Sisi Server
+
+Pengenalan sintaks dasar PHP sisi server, tipe data ketat, konfigurasi `.env.example`, dan aturan `.htaccess`.
+
+* **Berkas yang digunakan:** `p23/index.php`, `p23/hello.php`, `p23/salam.php`, `p23/typed.php`, `p23/config.php`, `p23/.env.example`, `p23/.htaccess`
+
+## Pertemuan 24 — Form, Sesi, Login & Keamanan Dasar
+
+Penanganan form dan validasi input, hashing password (`bcrypt`), login berbasis session, perlindungan CSRF, serta perbandingan contoh aman dan rentan.
+
+* **Berkas yang digunakan:** `p24/login.php`, `p24/logout.php`, `p24/dasbor.php`, `p24/auth.php`, `p24/users.php`, `p24/hash.php`, `p24/kontak.php`, `p24/helpers.php`, `p24/aman.php`, `p24/rentan.php`
+
+## Pertemuan 25 — Koneksi PHP–MySQL (PDO) & CRUD
+
+Koneksi PHP–MySQL menggunakan PDO (`kampus.sql`), token CSRF, dan operasi CRUD untuk tabel `mahasiswa` serta `kategori_wisata`.
+
+* **Berkas yang digunakan:** `p25/kampus.sql`, `p25/db.php`, `p25/koneksi.php`, `p25/config.php`, `p25/csrf.php`, `p25/helpers.php`, `p25/mahasiswa_repo.php`, `p25/index.php`, `p25/tambah.php`, `p25/edit.php`, `p25/hapus.php`, `p25/kategori_repo.php`, `p25/kategori_index.php`, `p25/kategori_tambah.php`, `p25/kategori_edit.php`, `p25/kategori_hapus.php`, `p25/.env.example`, `p25/.htaccess`
+
+## Pertemuan 26 — REST API dan JSON
+
+Implementasi REST API JSON dengan autentikasi Bearer token untuk endpoint `halo.php`, `mahasiswa.php`, dan `kategori-wisata.php`, dilengkapi klien frontend `index.html` dan `app.js`.
+
+* **Berkas yang digunakan:** `p26/api/halo.php`, `p26/api/mahasiswa.php`, `p26/api/kategori-wisata.php`, `p26/index.html`, `p26/app.js`, `p26/seed_mahasiswa_p26.sql`, `p26/.env.example`, `p26/.htaccess`
+* **Panduan & dokumentasi lengkap:** [`p26/README.md`](./p26/README.md)
+
+## Catatan
+
+* Berkas `.env`, `node_modules/`, dan `dist/` tidak di-commit ke repositori (diatur melalui `.gitignore`).
+* Sebagian draf kode dan dokumentasi dibantu dengan Google Gemini lalu diuji di lokal.
